@@ -1,0 +1,27 @@
+# Local datasets (download separately; do not commit raw customer-level data)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+
+# Tableau temporary and backup files
+*.twbr
