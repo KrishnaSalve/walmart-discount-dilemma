@@ -19,7 +19,7 @@ The project includes an interactive Tableau dashboard designed to communicate di
 
 The project includes an interactive Tableau dashboard consisting of four analytical views covering overall business performance, order analysis, customer analysis, and product performance.
 
-**[View Interactive Dashboard on Tableau Public](https://public.tableau.com:9443/views/WalmartDiscountDilemmaDashboard/WalmartDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/krishna.salve/viz/WalmartDiscountDilemmaDashboard/WalmartDashboard)**
 
 ### 1. Dashboard Overview
 
